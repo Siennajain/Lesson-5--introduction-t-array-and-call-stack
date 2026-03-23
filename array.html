@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="join"></p>
+    <p id="beforepop"></p>
+    <p id="afterpop"></p>
+
+    <script>
+        var fruits =["mango","banana","jackfruit","apple"]
+
+        document.getElementById("demo").innerHTML=fruits[2]
+        document.getElementById("join").innerHTML = fruits.join("🫸🫷")
+        document.getElementById("beforepop").innerHTML = fruits
+        fruits.pop()
+        document.getElementById("afterpop").innerHTML = fruits
+    </script>
+</body>
+</html>
